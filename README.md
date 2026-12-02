@@ -19,12 +19,6 @@ Gmail Send emails, check unread messages, summarize the inbox
 Google Calendar Create and view meetings, reschedule or cancel events, warn about time conflicts 
 Google Docs Create, summarize, and edit documents 
 
-Also included:
-Secure sign-in** with Google OAuth 2.0 and the option to disconnect your account at any time
-Confirmation before sensitive actions** such as sending an email, editing a document, or deleting an item
-Task status and confirmation** after every command, with clear error messages when something fails
-Activity log and chat history** for accountability and debugging
-
  Tech Stack
  React.js 
  Python (Flask or FastAPI), LangChain, LangSmith, Pydantic 
